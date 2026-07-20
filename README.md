@@ -1,1 +1,1 @@
-<img width="888" height="649" alt="Parth Patel (rigalis) - GitHub profile banner: low-level systems, security research, and CTF player" src="https://github.com/user-attachments/assets/f5a275e8-ad44-4d5a-8899-b50c2721af77" />
+<img width="888" height="649" alt="Parth Patel (rigalis) - GitHub profile banner: low-level systems, security research, and CTF player" src="https://github.com/user-attachments/assets/ce77dcca-771d-4b50-87b9-373fe83df213" />
