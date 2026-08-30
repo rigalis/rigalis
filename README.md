@@ -3,3 +3,10 @@
 <a href="https://github.com/antonkomarev/github-profile-views-counter">
     <img src="https://komarev.com/ghpvc/?username=rigalis&color=608F84&style=for-the-badge">
 </a>
+
+<p align="center">
+  <sub>
+    <strong>Parth Patel · @rigalis</strong><br>
+    Systems Programming · Compilers · Linux · Cybersecurity · Open Source
+  </sub>
+</p>
