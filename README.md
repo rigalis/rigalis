@@ -20,7 +20,7 @@ am deep into systems, cybersecurity and ai. i occasionally design stuff too.
 
 **// on the competitive side**
 <br>&emsp; - a [6x ctf/hackathon winner](https://rigalis.me/#achievements).
-<br>&emsp; - finalist @ Indian Army's [Terrier Cyber Quest '26](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301829), involving 36 hours of live vulnerability research and bug hunting.
+<br>&emsp; - finalist @ Indian Army's [Terrier Cyber Quest '26](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301829), 36 hours of live bug hunting and vulnerability research.
 <br>&emsp; - playing ctfs with [THEM?!](https://ctftime.org/team/387399).
 
 <br>
