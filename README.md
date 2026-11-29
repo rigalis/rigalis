@@ -11,9 +11,9 @@ am deep into systems, cybersecurity and ai. i occasionally design stuff too.
 <br>&emsp; - contributing upstream @ [LLVM](https://github.com/llvm) and exploring compiler internals.
 <br>&emsp; - research collaboration with IIT Bombay under [ANRF-PAIR](https://www.iitb.ac.in/breaking-news/iit-bombay-hosts-anrf-pair-commencement-meeting-and-mou-signing-ceremony).
 <br>&emsp; - head of r&d @ [DJS Arya](https://djsarya.in/).
-<br>&emsp;&emsp; ↳ [AIR 1, World Rank 10](https://www.cansatcompetition.com/assets/docs/2026/Rankings_2026.png) @ International CanSat '26, AAS & NASA.
+<br>&emsp;&emsp; ↳ [AIR 1, World Rank 10](https://www.cansatcompetition.com/assets/docs/2026/Rankings_2026.png) @ International CanSat Competition'26, AAS & NASA.
 <br>&emsp;&emsp; ↳ winner of the [Mark Walker Best Ground Station Award](https://www.cansatcompetition.com/winners.html).
-<br>&emsp;&emsp; ↳ finalist @ [ISRO IN-SPACe CanSat](https://www.ssdf.org.in/).
+<br>&emsp;&emsp; ↳ finalist @ [ISRO IN-SPACe CanSat'26](https://www.ssdf.org.in/).
 <br>&emsp; - open source contributions to [Layer5](https://github.com/layer5io).
 
 <br>
